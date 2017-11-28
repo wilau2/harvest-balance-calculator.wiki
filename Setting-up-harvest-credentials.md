@@ -1,6 +1,5 @@
-- Login to harvest
+- Login to [harvest](https://id.getharvest.com/developers)
 
-- Go to `https://id.getharvest.com/developers`
 
 ![alt text](https://github.com/wilau2/harvest-balance-calculator/blob/master/docs/harvest_creds_creation_step1.png)
 
